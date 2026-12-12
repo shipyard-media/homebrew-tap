@@ -8,7 +8,7 @@
 cask "exeat" do
   version "0.1.0"
   # asset: Exeat-0.1.0.dmg
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "6528d61ab491033ff20875df25286c31714b427258f99267a71ecad7b596a3a5"
 
   url "https://github.com/shipyard-media/exeat/releases/download/v#{version}/Exeat-#{version}.dmg"
   name "Exeat"

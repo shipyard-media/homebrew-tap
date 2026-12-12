@@ -17,12 +17,12 @@ class Exeat < Formula
     on_arm do
       url "https://github.com/shipyard-media/exeat/releases/download/v0.1.0/exeat-v0.1.0-aarch64-apple-darwin.tar.gz"
       # asset: exeat-v0.1.0-aarch64-apple-darwin.tar.gz
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      sha256 "b5eb81cc590c9fd4bb47bf569e3adf0c2dbdfeb7506297817f9102fce1ffa092"
     end
     on_intel do
       url "https://github.com/shipyard-media/exeat/releases/download/v0.1.0/exeat-v0.1.0-x86_64-apple-darwin.tar.gz"
       # asset: exeat-v0.1.0-x86_64-apple-darwin.tar.gz
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      sha256 "c7faa130e2c5ed0ce0259aa10a068921052536360bc86f50af5be6e927053490"
     end
   end
 
@@ -30,12 +30,12 @@ class Exeat < Formula
     on_intel do
       url "https://github.com/shipyard-media/exeat/releases/download/v0.1.0/exeat-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
       # asset: exeat-v0.1.0-x86_64-unknown-linux-gnu.tar.gz
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      sha256 "0b0b1b22755000ad8605e1ac24516794ed2501b338a86b319dcf4ff10561dd70"
     end
     on_arm do
       url "https://github.com/shipyard-media/exeat/releases/download/v0.1.0/exeat-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
       # asset: exeat-v0.1.0-aarch64-unknown-linux-gnu.tar.gz
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      sha256 "7974d669b8c8cb089fa55e6465bdd5dda3010724d58ba35820f504960a19f2da"
     end
   end
 
