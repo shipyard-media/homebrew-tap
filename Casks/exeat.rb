@@ -1,0 +1,21 @@
+# Menu bar app for exeat.
+# Install: brew install --cask shipyard-media/tap/exeat
+#
+# The URL is the planned v0.1.0 DMG. A sha256 of 64 zeros is a placeholder,
+# not the release digest. After the release is published, from a checkout
+# of shipyard-media/exeat:
+#   sh packaging/homebrew/fill-checksums.sh /path/to/this/tap
+cask "exeat" do
+  version "0.1.0"
+  # asset: Exeat-0.1.0.dmg
+  sha256 "6528d61ab491033ff20875df25286c31714b427258f99267a71ecad7b596a3a5"
+
+  url "https://github.com/shipyard-media/exeat/releases/download/v#{version}/Exeat-#{version}.dmg"
+  name "Exeat"
+  desc "Sandbox for running coding agents on open models"
+  homepage "https://exeat.dev/"
+
+  depends_on macos: :sonoma
+
+  app "Exeat.app"
+end
