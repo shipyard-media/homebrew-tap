@@ -2,9 +2,7 @@ class Planloop < Formula
   desc "Agent loop and local daemon that plans each task, then works it step by step"
   homepage "https://github.com/shipyard-media/planloop"
   url "https://github.com/shipyard-media/planloop/archive/refs/tags/v0.1.0.tar.gz"
-  # PLACEHOLDER: v0.1.0 is not tagged yet. After the tag exists, replace this with
-  #   curl -sL https://github.com/shipyard-media/planloop/archive/refs/tags/v0.1.0.tar.gz | shasum -a 256
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "7854b5cb87fa3c288c5807e6618b0b7e6b05dbebb5a063a4773f00c505fe34c2"
   license "Apache-2.0"
   head "https://github.com/shipyard-media/planloop.git", branch: "main"
 
