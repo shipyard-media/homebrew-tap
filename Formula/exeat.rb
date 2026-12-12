@@ -1,0 +1,49 @@
+# CLI for exeat.
+# Install: brew install shipyard-media/tap/exeat
+#
+# URLs are the planned v0.1.0 GitHub release assets. A sha256 of 64 zeros
+# is a placeholder, not the release digest. After the release is published,
+# from a checkout of shipyard-media/exeat:
+#   sh packaging/homebrew/fill-checksums.sh /path/to/this/tap
+# Source tarball (this formula does not install it):
+#   https://github.com/shipyard-media/exeat/archive/refs/tags/v0.1.0.tar.gz
+#   shasum -a 256 that file after the tag exists. It is not in SHA256SUMS.
+class Exeat < Formula
+  desc "Sandbox for running coding agents on open models"
+  homepage "https://exeat.dev/"
+  license "Apache-2.0"
+
+  on_macos do
+    on_arm do
+      url "https://github.com/shipyard-media/exeat/releases/download/v0.1.0/exeat-v0.1.0-aarch64-apple-darwin.tar.gz"
+      # asset: exeat-v0.1.0-aarch64-apple-darwin.tar.gz
+      sha256 "b5eb81cc590c9fd4bb47bf569e3adf0c2dbdfeb7506297817f9102fce1ffa092"
+    end
+    on_intel do
+      url "https://github.com/shipyard-media/exeat/releases/download/v0.1.0/exeat-v0.1.0-x86_64-apple-darwin.tar.gz"
+      # asset: exeat-v0.1.0-x86_64-apple-darwin.tar.gz
+      sha256 "c7faa130e2c5ed0ce0259aa10a068921052536360bc86f50af5be6e927053490"
+    end
+  end
+
+  on_linux do
+    on_intel do
+      url "https://github.com/shipyard-media/exeat/releases/download/v0.1.0/exeat-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
+      # asset: exeat-v0.1.0-x86_64-unknown-linux-gnu.tar.gz
+      sha256 "0b0b1b22755000ad8605e1ac24516794ed2501b338a86b319dcf4ff10561dd70"
+    end
+    on_arm do
+      url "https://github.com/shipyard-media/exeat/releases/download/v0.1.0/exeat-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
+      # asset: exeat-v0.1.0-aarch64-unknown-linux-gnu.tar.gz
+      sha256 "7974d669b8c8cb089fa55e6465bdd5dda3010724d58ba35820f504960a19f2da"
+    end
+  end
+
+  def install
+    bin.install "exeat"
+  end
+
+  test do
+    assert_match "exeat #{version}", shell_output("#{bin}/exeat --version")
+  end
+end
