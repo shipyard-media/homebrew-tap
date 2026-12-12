@@ -1,10 +1,8 @@
 class Musterbook < Formula
   desc "Agent memory, skills and routines as plain Markdown, with an MCP server"
   homepage "https://github.com/shipyard-media/musterbook"
-  # PLACEHOLDER: the v0.1.0 tag does not exist yet. Replace sha256 with the tarball's real
-  # checksum once the tag is pushed: curl -fsSL <url> | shasum -a 256
   url "https://github.com/shipyard-media/musterbook/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "0fcbf282f27733559c3e9dab586c5b8006a90cf7486d958b3d96622e974867d3"
   license "Apache-2.0"
   head "https://github.com/shipyard-media/musterbook.git", branch: "main"
 
