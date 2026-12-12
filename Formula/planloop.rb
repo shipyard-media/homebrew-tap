@@ -11,7 +11,7 @@ class Planloop < Formula
   depends_on "rust" => :build
 
   def install
-    system "cargo", "install", *std_cargo_args(path: "crates/planloop-cli")
+    system "cargo", "install", *std_cargo_args(path: "crates/planloop")
     system "cargo", "install", *std_cargo_args(path: "crates/planloopd")
   end
 
