@@ -32,3 +32,14 @@ Installs [exeat](https://exeat.dev), the free, open source sandbox for AI coding
 the `exeat` command from the [v0.1.0 GitHub release](https://github.com/shipyard-media/exeat/releases/tag/v0.1.0)
 for macOS and Linux. The cask installs the signed and notarized Exeat app (macOS 14 or later). Checksums come
 from the release's `SHA256SUMS`.
+
+## planloop
+
+```sh
+brew install shipyard-media/tap/planloop
+```
+
+Builds [planloop](https://github.com/shipyard-media/planloop), the agent loop and local daemon, from its
+tagged source release and installs the `planloop` and `planloopd` commands. Works on macOS and Linux.
+
+Update with `brew upgrade planloop`. Uninstall with `brew uninstall planloop`.
